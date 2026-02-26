@@ -4,5 +4,3 @@ echo "Создание резервной копии..."
 date
 echo "Резервное копирование завершено"
 # This is a comment
-
-syntax error here
