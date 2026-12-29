@@ -1,0 +1,5 @@
+# Example cron schedule for backup.sh
+# Run the backup every day at 02:00.
+# Replace /home/user/git/test with the real path to the repository before use.
+
+0 2 * * * /home/user/git/test/backup.sh "$HOME/Documents" "$HOME/backups" >> "$HOME/backups/backup.log" 2>&1
