@@ -7,6 +7,8 @@
 # Defaults:
 #   SOURCE_DIR = $HOME/Documents
 #   BACKUP_DIR = $HOME/backups
+#
+# Supported platforms: Linux, macOS and Git Bash on Windows.
 
 set -euo pipefail
 
